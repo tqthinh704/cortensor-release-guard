@@ -3,6 +3,7 @@
 - **Status:** Active (Cortensor Hackathon #5 Submission)
 - **Version:** `0.1.0`
 - **OpenMinion SDK:** `openminion==0.1.25` (Python `>= 3.11`, verified on Python `3.12.1` Windows 11)
+- **Demo Video:** https://youtu.be/48VtmWJvMZo (3m 47s, EN voiceover + EN subtitles, live Ollama `qwen3:8b` run)
 - **License:** MIT
 
 ## Verified Capabilities

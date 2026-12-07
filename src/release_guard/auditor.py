@@ -104,14 +104,17 @@ def run_release_audit(
                     f"Observed tools called: {ctx.calls}.\n"
                     "Do NOT explain in prose. Output ONLY a single valid JSON object with keys: "
                     "target_repo, summary, proposed_verdict ('PASS' or 'FAIL'), release_tag, "
-                    "and claims (list of objects each having claim_id, claim_type, file_path, "
-                    "symbol_name or cli_flag, statement)."
+                    "and claims (list of objects each having claim_id, "
+                    "claim_type (MUST be one of exact lowercase strings: 'symbol', 'file', 'cli_flag', 'line_range'), "
+                    "file_path, symbol_name or cli_flag, statement)."
                 )
                 with Agent[str, AuditReport](
                     runtime=runtime,
                     name="release-guard-formatter",
                     instructions=(
                         "Format the audit findings into a single valid AuditReport JSON object. "
+                        "Every claim.claim_type MUST be one of exact lowercase strings: "
+                        "'symbol', 'file', 'cli_flag', or 'line_range'. "
                         "Output raw JSON only with zero prose."
                     ),
                     output_type=AuditReport,

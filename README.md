@@ -5,6 +5,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![OpenMinion SDK](https://img.shields.io/badge/OpenMinion-0.1.25-blue.svg)](https://github.com/openminion/openminion)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
+[![Demo Video](https://img.shields.io/badge/Demo%20Video-YouTube%20(3m47s)-red.svg)](https://youtu.be/48VtmWJvMZo)
+
+**Demo Video (3m 47s, EN voiceover + EN subtitles, live Ollama `qwen3:8b` run):** https://youtu.be/48VtmWJvMZo
 
 ---
 
